@@ -1,0 +1,13 @@
+# Clave de OpenRouter
+.env
+
+# Índice de embeddings (se regenera con Ollama la primera vez)
+indice/
+
+# Python
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+guion_presentacion.md
+explicacion_notebook.md
